@@ -1,0 +1,37 @@
+# Local Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state files and backups
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*
+
+# Variables — sensitive info should never be committed
+*.tfvars
+*.tfvars.json
+terraform.tfvars
+secret.auto.tfvars
+*.pem
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Module-specific files
+modules/*/.terraform/
+
+# Files from IDEs
+.vscode/
+.idea/
+
+# OS generated junk files
+.DS_Store
+Thumbs.db
